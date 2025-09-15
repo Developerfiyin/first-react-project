@@ -1,5 +1,5 @@
 import "./navbar.css";
-const navbar = () => {
+function Navbar() {
   return (
     <div className="nav">
       <div className="nav-logo">First react Project</div>
@@ -11,5 +11,6 @@ const navbar = () => {
       </ul>
     </div>
   );
-};
-export default navbar;
+}
+
+export default Navbar;

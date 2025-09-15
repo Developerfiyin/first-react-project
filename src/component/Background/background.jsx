@@ -4,7 +4,7 @@ import image1 from "./src/assets/image1.png";
 import image2 from "./src/assets/.image2.png";
 import image3 from "./src/assets/image3.png";
 
-const background = ({ playStatus, heroCount }) => {
+function Background({ playStatus, heroCount }) {
   if (playStatus) {
     return (
       <video
@@ -27,5 +27,6 @@ const background = ({ playStatus, heroCount }) => {
   } else if (heroCount === 2) {
     return <img src={image3} alt="the third image" className="background" />;
   }
-};
-export default background;
+}
+
+export default Background;
