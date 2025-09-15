@@ -45,3 +45,16 @@
   border-radius: 7.5px;
   cursor: pointer;
 }
+.hero-dot.orange {
+  background-color: orangered;
+}
+
+.hero-play {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.hero-play p {
+  color: #fff;
+  font-size: 19px;
+}
