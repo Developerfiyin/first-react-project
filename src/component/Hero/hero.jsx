@@ -1,5 +1,5 @@
 import "./hero.css";
-import arrow from "./src/assets/arrow_btn.png";
+import arrow from "./assets/arrow_btn.png";
 import play_icon from "./assets/play_icon.png";
 import pause_icon from "./assets/pause_icon.png";
 const Hero = ({
