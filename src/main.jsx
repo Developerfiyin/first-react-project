@@ -8,12 +8,3 @@ createRoot(document.getElementById("root")).render(
     <App />
   </StrictMode>
 );
-function page() {
-  return (
-    <>
-      <App />;
-    </>
-  );
-}
-
-root.render(<page />);
