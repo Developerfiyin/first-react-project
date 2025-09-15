@@ -20,6 +20,19 @@ const Hero = ({
         <p>Explore the features</p>
         <img src={arrow} alt="the arrow image" />
       </div>
+      <div className="hero-btn-play">
+        <ul className="hero-dots">
+          <li
+            className={heroCount === 0 ? "hero-dot orange " : "hero-dot"}
+          ></li>
+          <li
+            className={heroCount === 1 ? "hero-dot orange " : "hero-dot"}
+          ></li>
+          <li
+            className={heroCount === 2 ? "hero-dot orange " : "hero-dot"}
+          ></li>
+        </ul>
+      </div>
     </div>
   );
 };
