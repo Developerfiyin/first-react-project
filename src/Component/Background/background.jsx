@@ -23,6 +23,7 @@ function Background({ playStatus, heroCount }) {
   } else if (heroCount === 2) {
     return <img src={image3} className="background" alt="the third image" />;
   }
+  console.log(heroCount);
   return;
 }
 export default Background;
