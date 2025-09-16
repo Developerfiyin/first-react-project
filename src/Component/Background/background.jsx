@@ -17,11 +17,17 @@ function Background({ playStatus, heroCount }) {
       ></video>
     );
   } else if (heroCount === 0) {
-    return <img src={image1} className="background" alt="the first image" />;
+    return (
+      <img src={image1} className="background fade-in" alt="the first image" />
+    );
   } else if (heroCount === 1) {
-    return <img src={image2} className="background" alt="the second image" />;
+    return (
+      <img src={image2} className="background fade-in" alt="the second image" />
+    );
   } else if (heroCount === 2) {
-    return <img src={image3} className="background" alt="the third image" />;
+    return (
+      <img src={image3} className="background fade-in" alt="the third image" />
+    );
   }
   console.log(heroCount);
   return;

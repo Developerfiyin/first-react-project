@@ -48,3 +48,14 @@
 .hero-dot.orange {
   background: orangered;
 }
+.hero-play {
+  display: flex;
+  align-items: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.hero-play p {
+  color: #fff;
+  font-size: 19px;
+}

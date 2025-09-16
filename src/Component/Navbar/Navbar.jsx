@@ -2,7 +2,7 @@ import "./Navbar.css";
 const Navbar = () => {
   return (
     <div className="nav">
-      <div className="nav-logo">Evolution</div>
+      <div className="nav-logo">My first react project</div>
       <ul className="nav-menu">
         <li>Home</li>
         <li>Explore</li>
