@@ -1,10 +1,9 @@
 import { useState } from "react";
 import "./App.css";
 
-// import Navbar from "./Component/Navbar";
 import Hero from "./Component/Hero/Hero";
 import Navbar from "./Component/Navbar/Navbar";
-import Background from "./Component/Background/background"
+import Background from "./Component/Background/background";
 
 const App = () => {
   const [heroCount, setHeroCount] = useState(0);
@@ -33,4 +32,3 @@ const App = () => {
 };
 
 export default App;
-
