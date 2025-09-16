@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./App.css";
+import { createRoot } from "react-dom/client";
 import Background from "./Component/Background/";
 import Navbar from "./Component/Navbar";
 import Hero from "./Component/Hero";
@@ -27,5 +28,5 @@ const App = () => {
     </div>
   );
 };
-
+createRoot(document.getElementById("root")).render(<Navbar />);
 export default App;
