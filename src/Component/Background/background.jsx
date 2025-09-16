@@ -18,6 +18,10 @@ function Background({ playStatus, heroCount }) {
     );
   } else if (heroCount === 0) {
     return <img src={image1} className="background" alt="the first image" />;
+  } else if (heroCount === 1) {
+    return <img src={image2} className="background" alt="the second image" />;
+  } else if (heroCount === 2) {
+    return <img src={image3} className="background" alt="the third image" />;
   }
   return;
 }

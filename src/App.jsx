@@ -1,7 +1,6 @@
 import { useState } from "react";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "/vite.svg";
 import "./App.css";
+import Background from "./Component/Background/";
 
 function App() {
   const [herocount, setHeroCount] = useState(2);
@@ -12,7 +11,11 @@ function App() {
     { text1: "Indulge", text2: "your passion" },
     { text1: "Give into", text2: "your passions" },
   ];
-  return <></>;
+  return (
+    <>
+      <Background />
+    </>
+  );
 }
 
 export default App;
