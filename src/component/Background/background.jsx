@@ -1,8 +1,8 @@
 import "./background.css";
-import video from "./src/assets/video1.mp4";
-import image1 from "./src/assets/image1.png";
-import image2 from "./src/assets/.image2.png";
-import image3 from "./src/assets/image3.png";
+import video from "../../assets/video1.mp4";
+import image1 from "../../assets/image1.png";
+import image2 from "../../assets/image2.png";
+import image3 from "../../assets/image3.png";
 
 function Background({ playStatus, heroCount }) {
   if (playStatus) {
@@ -13,7 +13,7 @@ function Background({ playStatus, heroCount }) {
         autoPlay
         loop
         muted
-        typeof="video1.mp4"
+        typeof="video/mp4"
       ></video>
     );
   } else if (heroCount === 0) {

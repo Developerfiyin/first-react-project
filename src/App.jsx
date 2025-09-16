@@ -1,7 +1,7 @@
 import { useState } from "react";
-import Background from "./component/Background/Background";
-import Navbar from "./component/Navbar/Navbar";
-import Hero from "./component/Hero/hero";
+import Background from "./component/Background/background.jsx";
+import Navbar from "./component/navbar/navbar.jsx";
+import Hero from "./component/Hero/hero.jsx";
 function App() {
   let heroData = [
     { text1: "Dive into what ", text2: "you love doing" },
@@ -33,4 +33,4 @@ function App() {
   );
 }
 
-export default App;
+export default App();
